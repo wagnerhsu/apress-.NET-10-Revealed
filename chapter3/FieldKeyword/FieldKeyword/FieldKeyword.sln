@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FieldKeyword", "FieldKeyword.csproj", "{EBB07FEF-7502-4E35-A541-5BCC944CD096}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBB07FEF-7502-4E35-A541-5BCC944CD096}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBB07FEF-7502-4E35-A541-5BCC944CD096}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBB07FEF-7502-4E35-A541-5BCC944CD096}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBB07FEF-7502-4E35-A541-5BCC944CD096}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
